@@ -1,0 +1,2 @@
+# 2026_scholarship_computer_science
+67
